@@ -1,0 +1,9 @@
+{
+    "tokenizer_type": "BPE",
+    "vocab_size": 265,
+    "num_merges": 200,
+    "train_tokens": 643834,
+    "validation_tokens": 72356,
+    "original_characters": 1115394,
+    "split_ratio": 0.9
+}

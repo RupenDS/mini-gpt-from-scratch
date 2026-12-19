@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+
+data/*.npy
+
+checkpoints/*.pt
+!checkpoints/best_mini_gpt_bpe_extended.pt
+
+generation/outputs/
+
+checkpoints/*_generation.txt
